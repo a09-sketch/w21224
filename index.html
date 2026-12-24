@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>黑糖所｜慢火手炒的黑糖日常</title>
+    <meta
+      name="description"
+      content="黑糖所（虛構示範品牌）— 復古質感黑糖手搖飲，台灣蔗糖慢火手炒、每日現煮珍珠與小農鮮乳。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- 導覽列 -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="黑糖所首頁">
+          <span class="brand-mark">糖</span>
+          <span class="brand-text">
+            <span class="brand-name">黑糖所</span>
+            <span class="brand-sub">BROWN SUGAR LAB</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="開啟選單"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="siteNav">
+          <a href="#story">品牌故事</a>
+          <a href="#menu">招牌菜單</a>
+          <a href="#quiz">命定測驗</a>
+          <a href="#game">接接樂</a>
+          <a href="#store">門市資訊</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- 主視覺封面 -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">慢火手炒 ・ 每日現煮</p>
+            <h1>一杯剛好的<br />黑糖日常</h1>
+            <p class="hero-desc">
+              嚴選台灣蔗糖，在銅鍋裡慢火熬出琥珀焦香。沒有過分的甜膩，只有剛剛好的溫潤厚實，陪你度過每一個想喘口氣的午後。
+            </p>
+            <div class="hero-actions">
+              <a href="#menu" class="btn btn-primary">看看招牌菜單</a>
+              <a href="#quiz" class="btn btn-outline">測測你的命定黑糖</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-image-frame">
+              <img
+                src="./images/hero-brown-sugar.jpg"
+                alt="黑糖所招牌手炒黑糖珍珠鮮奶"
+                loading="eager"
+              />
+            </div>
+            <div class="hero-badge">
+              <strong>100%</strong>
+              <span>台灣手炒蔗糖</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 品牌故事 -->
+      <section class="section story" id="story">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">OUR STORY</p>
+            <h2>把時間留給糖香與細節</h2>
+            <p class="section-subtitle">
+              黑糖所相信，好喝的秘密不在繁複的配料，而在每天清晨多熬的那三十分鐘。
+            </p>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <div class="pillar-number">01</div>
+              <h3>台灣蔗糖手炒</h3>
+              <p>
+                不添加焦糖色素，只用台灣在地黑糖慢火翻炒，保留自然的炭火焦香與柔和尾韻。
+              </p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-number">02</div>
+              <h3>每日現煮珍珠</h3>
+              <p>
+                每兩小時現煮一鍋，起鍋後浸入溫熱黑糖蜜悶煮入味，咬起來外軟內 Q 不硬心。
+              </p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-number">03</div>
+              <h3>小農香醇鮮乳</h3>
+              <p>
+                選用台灣在地牧場直送鮮乳，濃郁奶香能溫柔包覆黑糖的厚實甜味，喝完不口乾。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 招牌菜單 -->
+      <section class="section menu" id="menu">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">SIGNATURE MENU</p>
+            <h2>經典黑糖必喝</h2>
+            <p class="section-subtitle">
+              精選 6 款最具代表性的黑糖特調，冷飲熱飲都各有一種溫柔。
+            </p>
+          </div>
+
+          <div class="menu-grid" id="menuGrid"></div>
+        </div>
+      </section>
+
+      <!-- 互動小測驗 -->
+      <section class="section quiz" id="quiz">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">INTERACTIVE QUIZ</p>
+            <h2>命定黑糖推薦</h2>
+            <p class="section-subtitle">
+              花 10 秒回答 3 個小問題，幫你挑出今天最剛好的「飲料＋甜度＋冰塊」。
+            </p>
+          </div>
+
+          <div class="quiz-card" id="quizCard">
+            <!-- 由 script.js 動態渲染 -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 3D 小遊戲：黑糖接接樂 -->
+      <section class="section game-section" id="game">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">3D MINI GAME</p>
+            <h2>黑糖接接樂</h2>
+            <p class="section-subtitle">
+              移動飲料杯接住黑糖與稀有道具，避開冰塊！45 秒內達 150 分折 10 元、260 分折 20 元、380 分折 30 元，接到超稀有「神秘禮盒」還能轉輪盤抽免費飲料！
+            </p>
+          </div>
+
+          <div class="game-shell">
+            <div class="game-hud">
+              <div class="game-stat">
+                <span>目前分數</span>
+                <strong id="gameScore">0</strong>
+              </div>
+              <div class="game-legend">
+                <span>珍珠 +10</span>
+                <span>黑糖塊 +25</span>
+                <span class="is-bonus">雙倍星 ×2</span>
+                <span class="is-bonus">加時 +3s</span>
+                <span class="is-gift">神秘禮盒</span>
+                <span class="is-ice">冰塊 -20</span>
+              </div>
+              <div class="game-hud-right">
+                <div class="game-stat">
+                  <span>剩餘時間</span>
+                  <strong><span id="gameTime">45</span>s</strong>
+                </div>
+                <button
+                  type="button"
+                  class="game-mute-btn"
+                  id="gameMuteBtn"
+                  aria-label="關閉音效"
+                >
+                  🔊
+                </button>
+              </div>
+            </div>
+
+            <div class="game-stage">
+              <div class="game-canvas-wrap" id="gameCanvasWrap"></div>
+              <div class="game-gift-badge" id="gameGiftBadge">已獲禮盒輪盤</div>
+              <div class="game-buff-badge" id="gameBuffBadge">分數 ×2</div>
+              <div class="game-status-toast" id="gameStatusBadge"></div>
+              <div class="game-overlay" id="gameOverlay">
+                <p class="eyebrow">READY TO PLAY</p>
+                <h3>接住手炒黑糖拿折扣！</h3>
+                <p>電腦用滑鼠左右移動或按鍵盤 <code>←</code> <code>→</code>，手機直接用手指在畫面左右滑動。</p>
+                <button type="button" class="btn btn-primary" id="gameStartBtn">
+                  開始遊戲（45 秒）
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 門市資訊 -->
+      <section class="section store" id="store">
+        <div class="container">
+          <div class="store-card">
+            <div class="store-info">
+              <p class="eyebrow">VISIT US</p>
+              <h2>門市資訊</h2>
+              <p class="store-note">
+                本網站為虛構飲料品牌示範用，以下地址與電話皆為虛構資料。
+              </p>
+
+              <dl class="store-details">
+                <div>
+                  <dt>門市地址</dt>
+                  <dd>夢想市示範區黑糖路一段 0 號（虛構地址）</dd>
+                </div>
+                <div>
+                  <dt>營業時間</dt>
+                  <dd>每日 11:00 – 21:00</dd>
+                </div>
+                <div>
+                  <dt>聯絡電話</dt>
+                  <dd>02-0000-0000（示範用號碼）</dd>
+                </div>
+              </dl>
+
+              <div class="store-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  data-order-type="立即外送訂購"
+                >
+                  立即外送訂購
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-outline"
+                  data-order-type="門市自取預約"
+                >
+                  門市自取預約
+                </button>
+              </div>
+            </div>
+
+            <div class="store-visual">
+              <div class="store-seal">
+                <span class="seal-top">手炒職人</span>
+                <strong class="seal-main">黑糖所</strong>
+                <span class="seal-bottom">EST. 2026</span>
+              </div>
+              <p class="store-quote">
+                「好糖不急，慢火才香。<br />今天也請給自己一杯黑糖的時間。」
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 黑糖所（虛構示範品牌）</p>
+        <p class="footer-sub">本網站內容、價格、地址與電話皆為展示用途</p>
+      </div>
+    </footer>
+
+    <!-- 訂購提示視窗 -->
+    <div class="modal-backdrop" id="orderModal" aria-hidden="true">
+      <div
+        class="modal-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <button
+          type="button"
+          class="modal-close"
+          id="modalClose"
+          aria-label="關閉視窗"
+        >
+          ×
+        </button>
+        <p class="eyebrow">DEMO NOTICE</p>
+        <h3 id="modalTitle">這是展示用網站喔！</h3>
+        <p class="modal-text" id="modalMessage">
+          「黑糖所」是虛構的飲料店品牌，目前沒有提供真實的訂購與外送服務。
+        </p>
+        <button type="button" class="btn btn-primary" id="modalConfirm">
+          我知道了
+        </button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
